@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Celestial Drift",
+    "artist": "Aria Nomura",
+    "medium": "Digital Oil",
+    "year": 2024,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuC4EOKhN4Auo0Filu9vYHK29KzV7wpig-mZSjDFdpNhBaZt0bAA07wwDzUDfKgV6DfuLXDxqGAXfq4fYxnSstkaOae9QWtagRsTy6MVjIziQUSMGPzpunko3BF0CtFkB_ixTZ9EusNYZeF2DeIaKt-i8X-dbwPjKHs5tRFLkjT5OJtCCez3L-zLy-16SHn8gcQM6aM8ejn0RemndaCTkLNIqdB3s06Qrsx5xanGJW_6MiUhfIOuLcoXFw89MrIOxbC_j17BzUSoV7g"
+  },
+  {
+    "id": 2,
+    "title": "Tactile Memory",
+    "artist": "Leon Vasquez",
+    "medium": "Oil on Canvas",
+    "year": 2024,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAh271Yp3Z_AwnkkNkAPGxiWPkChh2YamzliNUYWkQGze4g0fxHLPNVxtCgVrceM6flqpKBTmq95lJNaG4WHGOFKI8QfUMPY71tOET-10mrPS4P8wIKnzLMmFlNmPLSvL6ufKMKOxh7eAnPmKOmLcM1cdBInx_9PWKa9xnBk-lNR_fw7pdKWJz7xNY7KuWwsQ8DlGyDDgpEZ58szDjAyzMKiC-7_P1YB04SVP1aaIoT3xzFR7022enDxugbnMMumbHf8R7ozqWuXRE"
+  },
+  {
+    "id": 3,
+    "title": "Nebula Garden",
+    "artist": "Priya Khatri",
+    "medium": "Concept Art",
+    "year": 2024,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCPFgyrImgSvdvsqJF2F7Rvih42Q6uZ1GjaBh3edPJOHpp6TrSZ3ZWDZwuCZ9-1TGUk6kWPMOU8QaQ2y5f4U4mkKoyb5ZqEaWjrsAlCUNJ5u6PK5IIebVOT3LI6wdIZLVxm6GgplW2kk4QFiY5Xoaq0qONLaISlph7YYCQlcv_QNXI9ZC5JxdUkRQQhq33X0IVheYf1hSd6YjQ2w78ZjPt4w4WAvz6npOAQewa00dOG3LbMPbRB52f1aoGg3-iPggzG2M6moUiDk6c"
+  },
+  {
+    "id": 4,
+    "title": "Petal Frequencies",
+    "artist": "Seo-Yeon Park",
+    "medium": "Watercolour",
+    "year": 2023,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB7KWOzh9udExaDkaSyRzXdKNftNMJImJ4SKbuQ9n-dtbbWXQ5LsNZ_aK7ObRoxcRN6oZy7bGhwchiM3CcEIuLWaR_s8tOAsL1h7qEqXmc8uBOYlC5ATyaW4Ran31enTH983_XqadgPB6zE4BaE8lUesIcHwHSaKkkk_aowH3Rnj5l5ep2fOhOzSiIzwqxapyq-xlgnr3z1ebvRrgN2fV09YPIa2m_JDxY4oRdAjpvgFj4WMzpM2QJWE3jO6WiGpewMXMGPbsFthuk"
+  },
+  {
+    "id": 5,
+    "title": "Interstellar Passage",
+    "artist": "Kai Thornton",
+    "medium": "3D Render",
+    "year": 2024,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBPzlY80_h70v_zfpWTqiGtrXCfLRAYod6UFK4zYy9Ib5Q4UPK-sJ6WUxMzVDt8WMakMERnZ4o99jrgqNtxc45Yvmrca2S189mLrGT-fiEPibJ5Utjjikf5bwtHHbNnqn2KfzzCk83ZWh0ETIYPsDyBUstFu2ANAVYauuCyuxc4K3yvOxGbJXSGlX22VysgvdrCcRWsI2sEbuLZQUEceNCElngGitDDcyn4oODPXkJONEOtJLm5x0xA_Yebwd4tqBOytME0m_b_XPo"
+  },
+  {
+    "id": 6,
+    "title": "Brushwork Study",
+    "artist": "Mara Delacroix",
+    "medium": "Mixed Media",
+    "year": 2024,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDqqffaP4LewC1ZjOTadRllswzGFZ2yxfii4549Pe5O8tk35T0kM_4dRqQy3jnjP0FkAB8fnO4NqTwA79un4J4nRC4tNIPf8JDd_pcch1C2nQI7m9TX_1KlJSG1RYjSiZttcZMfKNM53R_OJXWjgL-MeP8O4yM_geTL80GybgEw2dTgx98z6PLLbtpYZEc6GSdLPEOGyMEjHh7hAlOyLjn6MZeNVb9vKavyEziDnm6PhH70dxmS1o4LfX0IGyotknHi-2UMK4W6UM0"
+  }
+]

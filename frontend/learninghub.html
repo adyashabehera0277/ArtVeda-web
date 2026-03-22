@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learning Hub | Art Veda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "inverse-primary": "#bac6ec",
+              "surface-container-high": "#e7e8e9",
+              "surface": "#f8f9fa",
+              "tertiary-fixed-dim": "#ffb4a4",
+              "secondary": "#5a5e6c",
+              "on-surface-variant": "#45464e",
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "secondary-container": "#dcdff0",
+              "on-secondary-fixed": "#171b27",
+              "on-tertiary-fixed": "#3e0500",
+              "tertiary": "#4f0900",
+              "outline": "#75777e",
+              "secondary-fixed-dim": "#c2c6d7",
+              "surface-dim": "#d9dadb",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7f2a18",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdad3",
+              "surface-tint": "#525e7f",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-container": "#f7856c",
+              "on-primary-container": "#98a4c9",
+              "tertiary-container": "#6f1e0e",
+              "surface-variant": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#3a4666",
+              "on-secondary-fixed-variant": "#424654",
+              "surface-container": "#edeeef",
+              "on-primary-fixed": "#0d1a38",
+              "inverse-surface": "#2e3132",
+              "inverse-on-surface": "#f0f1f2",
+              "outline-variant": "#c6c6ce",
+              "surface-bright": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "secondary-fixed": "#dfe2f3",
+              "primary-container": "#2e3a59",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-container": "#5e6271",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#bac6ec",
+              "primary-fixed": "#dae2ff",
+              "on-secondary": "#ffffff",
+              "primary": "#182442",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-slate-900/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-['Newsreader'] italic text-2xl font-bold text-[#182442] dark:text-indigo-300" href="feed.html">Art Veda</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="feed.html">Feed</a>
+<!-- <a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="Gallery.html">Gallery</a> -->
+<a class="text-[#182442] dark:text-indigo-300 font-bold border-b-2 border-[#182442] dark:border-indigo-400 pb-1" href="learninghub.html">Learning Hub</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="marketplace.html">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="profile.html">Profile</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex bg-surface-container-low px-4 py-2 rounded-full items-center gap-2">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input id="hub-search" class="bg-transparent border-none focus:ring-0 text-sm w-48 font-label" placeholder="Search Masterclasses..." type="text" autocomplete="off"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity duration-300 text-[#182442] dark:text-indigo-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="hover:opacity-80 transition-opacity duration-300 text-[#182442] dark:text-indigo-400">
+<span class="material-symbols-outlined">mail</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Portrait of a female digital artist smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2fW8pEnKYSvL6QZndHerfLQ3P1GvBzef_pM50UbNWxLVaVEt5VHeSJtgB-x4UNh0UbLm72_QWRMTUYoSpN0kMXjE4R5Z3MFIOkRqD01YEuCYAOQmFRa7NYr9y3W7d0xVZo5cZnkMAKJi5Krqu6VQUgIX9P6IlLQ06_0TL0WE2Li2CIJ5xoDjHRfKivlHuGiBzMrdYGC8oWzw6gtU58MKFwyDyiQfJeoQtob0rb4cLwnrXjfZ4qh4bByvd28LvtaBvEin3R8y-89U"/>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-20">
+<!-- Learning Hub loads tutorials from json-server (db.json). Run: npm start → http://localhost:3000/frontend/learninghub.html -->
+<!-- Hero: Featured Tutorials -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-16">
+<div class="mb-8 flex justify-between items-end">
+<div>
+<span class="font-label text-xs uppercase tracking-widest text-tertiary font-bold">Curated Excellence</span>
+<h1 class="font-headline text-5xl md:text-6xl italic mt-2 text-primary">Masterclass Spotlights</h1>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div id="featured-root" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Filled by learning hub script (json-server) -->
+</div>
+</section>
+<!-- Category Filter -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-12">
+<div id="hub-filters" class="flex flex-wrap items-center gap-4 border-b border-outline-variant/30 pb-6">
+<button type="button" data-hub-cat="all" class="hub-filter px-6 py-2 bg-primary text-on-primary rounded-full text-sm font-bold">All Content</button>
+<button type="button" data-hub-cat="Technique" class="hub-filter px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-medium hover:bg-secondary-container transition-colors">Technique</button>
+<button type="button" data-hub-cat="Software" class="hub-filter px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-medium hover:bg-secondary-container transition-colors">Software</button>
+<button type="button" data-hub-cat="Artist Stories" class="hub-filter px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-medium hover:bg-secondary-container transition-colors">Artist Stories</button>
+<button type="button" data-hub-cat="Theory" class="hub-filter px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-medium hover:bg-secondary-container transition-colors">Theory</button>
+<button type="button" data-hub-cat="Business of Art" class="hub-filter px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-medium hover:bg-secondary-container transition-colors">Business</button>
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="px-8 max-w-screen-2xl mx-auto">
+<div id="hub-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12"></div>
+</section>
+<!-- Newsletter / Community Section -->
+<section class="mt-24 bg-surface-container-low py-20">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="font-headline italic text-2xl text-tertiary mb-4 block">The Weekly Curator</span>
+<h2 class="font-headline text-5xl italic text-primary mb-6">Stay Inspired</h2>
+<p class="text-lg text-secondary mb-10 max-w-2xl mx-auto leading-relaxed">Get a curated selection of techniques, artist interviews, and creative prompts delivered to your studio every Monday.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-1 bg-surface border-none border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-4 font-label" placeholder="Your studio email" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold hover:opacity-90 transition-opacity">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-200/50 dark:border-slate-800/50 bg-[#f8f9fa] dark:bg-slate-950">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 max-w-7xl mx-auto">
+<div>
+<span class="font-['Newsreader'] text-lg italic text-[#182442] dark:text-indigo-300">Art Veda</span>
+<p class="mt-4 text-slate-400 dark:text-slate-600 font-['Inter'] text-sm tracking-wide">© 2024 Art Veda. The Digital Curator.</p>
+</div>
+<div class="flex gap-8 md:justify-end">
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">About</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Blog</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Help</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Press</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="md:hidden fixed bottom-0 w-full bg-[#f8f9fa] dark:bg-slate-900/90 backdrop-blur-xl z-50 py-3 px-6 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="feed.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="Gallery.html">
+<span class="material-symbols-outlined">palette</span>
+<span class="text-[10px] font-bold">Gallery</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#182442]" href="learninghub.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="text-[10px] font-bold">Learning</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="marketplace.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-[10px] font-bold">Market</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</div>
+</div>
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script>AppRoutes.redirectToAuthIfNotLoggedIn();</script>
+<script src="http://localhost:3000/backend/tutorial.js"></script>
+<script>
+(function () {
+  const featuredRoot = document.getElementById("featured-root");
+  const hubGrid = document.getElementById("hub-grid");
+  const searchEl = document.getElementById("hub-search");
+  const filterWrap = document.getElementById("hub-filters");
+
+  let allTutorials = [];
+  let userById = {};
+  let lessonCountByTutorial = {};
+  let activeCategory = "all";
+  let searchQuery = "";
+
+  function escapeHtml(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function authorLabel(uid) {
+    const u = userById[uid];
+    if (!u) return "Artist";
+    if (u.username && String(u.username).trim()) return String(u.username).trim();
+    if (u.email) return String(u.email).split("@")[0];
+    return "Artist";
+  }
+
+  function tagsString(t) {
+    if (typeof t.tags === "string") return t.tags;
+    if (Array.isArray(t.tags)) return t.tags.join(" ");
+    return "";
+  }
+
+  function matchesSearch(t, q) {
+    if (!q) return true;
+    const s = q.toLowerCase();
+    return (
+      String(t.title || "")
+        .toLowerCase()
+        .includes(s) ||
+      tagsString(t).toLowerCase().includes(s)
+    );
+  }
+
+  function matchesCategory(t, cat) {
+    if (!cat || cat === "all") return true;
+    return String(t.category || "") === cat;
+  }
+
+  function filteredList() {
+    return allTutorials.filter(function (t) {
+      return matchesCategory(t, activeCategory) && matchesSearch(t, searchQuery);
+    });
+  }
+
+  function renderFeatured() {
+    const list = allTutorials.slice();
+    const feat = list.filter(function (t) {
+      return t.is_featured;
+    });
+    const ordered =
+      feat.length > 0
+        ? feat.concat(list.filter(function (t) {
+            return !t.is_featured;
+          }))
+        : list;
+    const main = ordered[0];
+    const side = ordered[1];
+
+    if (!main) {
+      featuredRoot.innerHTML =
+        '<p class="lg:col-span-12 text-on-surface-variant py-12 text-center">No tutorials yet. Add entries in <code class="text-primary">db.json</code> and run <code class="text-primary">npm start</code>.</p>';
+      return;
+    }
+
+    const mainDur = formatDurationMinutes(main.estimated_duration);
+    const mainAuthor = authorLabel(main.author_id);
+
+    const mainHtml =
+      '<div class="lg:col-span-8 group relative aspect-[16/9] overflow-hidden bg-surface-container-low cursor-pointer" data-hub-tut="' +
+      escapeHtml(main.id) +
+      '">' +
+      '<img alt="' +
+      escapeHtml(main.title) +
+      '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="' +
+      escapeHtml(main.thumbnail_url) +
+      '"/>' +
+      '<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>' +
+      '<div class="absolute bottom-0 left-0 p-8 md:p-12 w-full">' +
+      '<div class="flex items-center gap-3 mb-4">' +
+      '<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold rounded-full">Expert Choice</span>' +
+      '<span class="text-white/80 text-sm font-label flex items-center gap-1">' +
+      '<span class="material-symbols-outlined text-sm">schedule</span> ' +
+      escapeHtml(mainDur) +
+      "</span></div>" +
+      '<h2 class="font-headline text-4xl md:text-5xl text-white italic mb-4 max-w-2xl">' +
+      escapeHtml(main.title) +
+      "</h2>" +
+      '<div class="flex items-center justify-between flex-wrap gap-4">' +
+      '<div class="flex items-center gap-3">' +
+      '<span class="text-white font-medium">with ' +
+      escapeHtml(mainAuthor) +
+      "</span></div>" +
+      '<button type="button" class="bg-white text-primary px-8 py-3 rounded-full font-bold text-sm flex items-center gap-2 hover:bg-surface-container-low transition-colors group">' +
+      "Start Learning " +
+      '<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>' +
+      "</button></div></div></div>";
+
+    let sideHtml = "";
+    if (side) {
+      const sideDur = formatDurationMinutes(side.estimated_duration);
+      sideHtml =
+        '<div class="flex-1 group relative overflow-hidden bg-surface-container-low min-h-[200px] cursor-pointer" data-hub-tut="' +
+        escapeHtml(side.id) +
+        '">' +
+        '<img alt="' +
+        escapeHtml(side.title) +
+        '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 min-h-[200px]" src="' +
+        escapeHtml(side.thumbnail_url) +
+        '"/>' +
+        '<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>' +
+        '<div class="absolute bottom-0 left-0 p-6">' +
+        '<span class="text-tertiary-fixed text-xs font-bold uppercase mb-2 block">New Course</span>' +
+        '<h3 class="font-headline text-2xl text-white italic">' +
+        escapeHtml(side.title) +
+        "</h3>" +
+        '<span class="text-white/70 text-xs mt-2 block">' +
+        escapeHtml(sideDur) +
+        "</span></div></div>";
+    }
+
+    const communityHtml =
+      '<div class="bg-primary p-8 rounded-none flex flex-col justify-center">' +
+      '<h4 class="font-headline text-3xl text-white italic mb-4">Join Community Workshop</h4>' +
+      '<p class="text-on-primary-container text-sm mb-6 leading-relaxed">Collaborate live with 500+ artists this weekend. Topic: Abstract Narratives.</p>' +
+      '<button type="button" class="w-full py-4 bg-tertiary text-white font-bold rounded-full hover:bg-tertiary-container transition-colors">Register Now</button>' +
+      "</div>";
+
+    featuredRoot.innerHTML =
+      mainHtml +
+      '<div class="lg:col-span-4 flex flex-col gap-8">' +
+      (sideHtml || "") +
+      communityHtml +
+      "</div>";
+
+    featuredRoot.querySelectorAll("[data-hub-tut]").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        if (e.target.closest("button")) return;
+        const id = el.getAttribute("data-hub-tut");
+        if (id) redirectToTutorialDetails(id);
+      });
+    });
+    const btn = featuredRoot.querySelector(".lg\\:col-span-8 button");
+    if (btn && main)
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        redirectToTutorialDetails(main.id);
+      });
+  }
+
+  function cardHtml(t) {
+    const lessons = lessonCountByTutorial[t.id] || 0;
+    const rating =
+      t.rating != null && t.rating !== ""
+        ? Number(t.rating).toFixed(1)
+        : "—";
+    return (
+      '<div class="group cursor-pointer" data-hub-tut="' +
+      escapeHtml(t.id) +
+      '">' +
+      '<div class="aspect-[4/3] overflow-hidden mb-4 bg-surface-container-low">' +
+      '<img alt="' +
+      escapeHtml(t.title) +
+      '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="' +
+      escapeHtml(t.thumbnail_url) +
+      '"/>' +
+      "</div>" +
+      '<div class="flex justify-between items-start mb-2">' +
+      '<span class="text-[10px] uppercase tracking-tighter font-bold text-outline">' +
+      escapeHtml(t.category || "") +
+      "</span>" +
+      '<div class="flex items-center gap-1 text-tertiary">' +
+      '<span class="material-symbols-outlined text-xs" style="font-variation-settings: \'FILL\' 1;">star</span>' +
+      '<span class="text-xs font-bold italic">' +
+      escapeHtml(rating) +
+      "</span></div></div>" +
+      '<h4 class="font-headline text-xl mb-1 group-hover:text-primary transition-colors">' +
+      escapeHtml(t.title) +
+      "</h4>" +
+      '<p class="text-sm text-on-surface-variant mb-3">' +
+      escapeHtml(authorLabel(t.author_id)) +
+      "</p>" +
+      '<div class="flex items-center gap-3">' +
+      '<span class="text-[10px] px-2 py-0.5 border border-outline-variant text-outline rounded">' +
+      escapeHtml(t.difficulty_level || "") +
+      "</span>" +
+      '<span class="text-[10px] font-bold text-primary">' +
+      lessons +
+      " Lessons</span></div></div>"
+    );
+  }
+
+  function suggestCardHtml() {
+    return (
+      '<div class="group cursor-pointer">' +
+      '<div class="aspect-[4/3] overflow-hidden mb-4 bg-surface-container-low flex flex-col items-center justify-center border-2 border-dashed border-outline-variant p-8 text-center bg-surface-container-lowest">' +
+      '<span class="material-symbols-outlined text-4xl text-outline mb-4">add_circle</span>' +
+      '<h4 class="font-headline text-xl mb-2 italic">Suggest a Course</h4>' +
+      '<p class="text-xs text-outline leading-relaxed font-label">Don\'t see what you\'re looking for? Tell our curators what you want to learn next.</p>' +
+      "</div></div>"
+    );
+  }
+
+  function renderGrid() {
+    const list = filteredList();
+    hubGrid.innerHTML = list.map(cardHtml).join("") + suggestCardHtml();
+    hubGrid.querySelectorAll("[data-hub-tut]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        const id = el.getAttribute("data-hub-tut");
+        if (id) redirectToTutorialDetails(id);
+      });
+    });
+  }
+
+  function setFilterButtons() {
+    filterWrap.querySelectorAll(".hub-filter").forEach(function (btn) {
+      const cat = btn.getAttribute("data-hub-cat");
+      const on = cat === activeCategory;
+      btn.classList.toggle("bg-primary", on);
+      btn.classList.toggle("text-on-primary", on);
+      btn.classList.toggle("font-bold", on);
+      btn.classList.toggle("bg-surface-container-high", !on);
+      btn.classList.toggle("text-on-surface-variant", !on);
+      btn.classList.toggle("font-medium", !on);
+    });
+  }
+
+  filterWrap.addEventListener("click", function (e) {
+    const btn = e.target.closest(".hub-filter");
+    if (!btn) return;
+    activeCategory = btn.getAttribute("data-hub-cat") || "all";
+    setFilterButtons();
+    renderGrid();
+  });
+
+  searchEl.addEventListener("input", function () {
+    searchQuery = (searchEl.value || "").trim();
+    renderGrid();
+  });
+
+  async function init() {
+    const [tutorials, users, steps] = await Promise.all([
+      getTutorials(),
+      getAllUsers(),
+      getAllTutorialSteps(),
+    ]);
+    allTutorials = tutorials;
+    userById = {};
+    users.forEach(function (u) {
+      userById[u.id] = u;
+    });
+    lessonCountByTutorial = {};
+    steps.forEach(function (s) {
+      const tid = s.tutorial_id;
+      if (!tid) return;
+      lessonCountByTutorial[tid] = (lessonCountByTutorial[tid] || 0) + 1;
+    });
+    renderFeatured();
+    setFilterButtons();
+    renderGrid();
+  }
+
+  init().catch(function (err) {
+    console.error(err);
+    featuredRoot.innerHTML =
+      '<p class="lg:col-span-12 text-center py-12 text-error">Could not load tutorials. Is json-server running on port 3000? Run <code class="underline">npm start</code> from the project root.</p>';
+  });
+})();
+</script>
+</body></html>

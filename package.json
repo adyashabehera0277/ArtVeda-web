@@ -1,0 +1,16 @@
+{
+  "name": "art_veda_final",
+  "version": "1.0.0",
+  "description": "Open the app at http://localhost:3000/frontend/learninghub.html after npm start (json-server watches db.json and serves the repo as static files).",
+  "main": "script.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000 --static .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.14"
+  }
+}

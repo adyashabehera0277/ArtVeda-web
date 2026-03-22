@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tutorial | Art Veda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "inverse-primary": "#bac6ec",
+              "surface-container-high": "#e7e8e9",
+              "surface": "#f8f9fa",
+              "tertiary-fixed-dim": "#ffb4a4",
+              "secondary": "#5a5e6c",
+              "on-surface-variant": "#45464e",
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "secondary-container": "#dcdff0",
+              "on-secondary-fixed": "#171b27",
+              "on-tertiary-fixed": "#3e0500",
+              "tertiary": "#4f0900",
+              "outline": "#75777e",
+              "secondary-fixed-dim": "#c2c6d7",
+              "surface-dim": "#d9dadb",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7f2a18",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdad3",
+              "surface-tint": "#525e7f",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-container": "#f7856c",
+              "on-primary-container": "#98a4c9",
+              "tertiary-container": "#6f1e0e",
+              "surface-variant": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#3a4666",
+              "on-secondary-fixed-variant": "#424654",
+              "surface-container": "#edeeef",
+              "on-primary-fixed": "#0d1a38",
+              "inverse-surface": "#2e3132",
+              "inverse-on-surface": "#f0f1f2",
+              "outline-variant": "#c6c6ce",
+              "surface-bright": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "secondary-fixed": "#dfe2f3",
+              "primary-container": "#2e3a59",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-container": "#5e6271",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#bac6ec",
+              "primary-fixed": "#dae2ff",
+              "on-secondary": "#ffffff",
+              "primary": "#182442",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .article-body p {
+        margin-bottom: 1rem;
+        line-height: 1.7;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<header class="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-slate-900/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-['Newsreader'] italic text-2xl font-bold text-[#182442] dark:text-indigo-300" href="feed.html">Art Veda</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="feed.html">Feed</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="Gallery.html">Gallery</a>
+<a class="text-[#182442] dark:text-indigo-300 font-bold border-b-2 border-[#182442] dark:border-indigo-400 pb-1" href="learninghub.html">Learning Hub</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="marketplace.html">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="profile.html">Profile</a>
+</div>
+</div>
+</nav>
+</header>
+
+<!-- Load via http://localhost:3000/frontend/tutorial-details.html?id=... with npm start -->
+<main class="pt-24 pb-20 min-h-screen">
+  <div id="detail-error" class="hidden px-8 max-w-3xl mx-auto text-center py-24">
+    <p class="text-lg text-on-surface-variant mb-6">We could not load this tutorial.</p>
+    <a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="learninghub.html">Back to Learning Hub</a>
+  </div>
+
+  <article id="detail-root" class="hidden">
+    <div class="relative aspect-[21/9] max-h-[420px] overflow-hidden bg-surface-container-low">
+      <img id="detail-hero-img" alt="" class="w-full h-full object-cover"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+      <div class="absolute bottom-0 left-0 right-0 p-8 md:p-12 max-w-screen-2xl mx-auto">
+        <a class="text-white/90 text-sm font-label hover:text-white mb-4 inline-flex items-center gap-1" href="learninghub.html">
+          <span class="material-symbols-outlined text-base">arrow_back</span> Learning Hub
+        </a>
+        <p id="detail-meta" class="text-white/80 text-sm font-label mb-2"></p>
+        <h1 id="detail-title" class="font-headline text-4xl md:text-5xl text-white italic max-w-4xl"></h1>
+      </div>
+    </div>
+
+    <div class="px-8 max-w-3xl mx-auto py-12">
+      <div class="flex flex-wrap gap-4 items-center text-sm text-on-surface-variant mb-8 pb-8 border-b border-outline-variant/30">
+        <span id="detail-author" class="font-medium text-on-surface"></span>
+        <span id="detail-duration" class="flex items-center gap-1">
+          <span class="material-symbols-outlined text-base text-outline">schedule</span>
+          <span id="detail-duration-text"></span>
+        </span>
+        <span id="detail-difficulty" class="px-3 py-1 border border-outline-variant rounded text-xs uppercase tracking-tighter"></span>
+        <span id="detail-rating" class="flex items-center gap-1 text-tertiary"></span>
+      </div>
+
+      <div id="detail-intro" class="font-body text-lg text-on-surface-variant leading-relaxed mb-12 article-body"></div>
+
+      <h2 class="font-headline text-2xl italic text-primary mb-6">Lesson steps</h2>
+      <div id="detail-steps" class="space-y-10"></div>
+    </div>
+  </article>
+</main>
+
+<footer class="w-full py-12 border-t border-slate-200/50 dark:border-slate-800/50 bg-[#f8f9fa] dark:bg-slate-950">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 max-w-7xl mx-auto">
+<div>
+<span class="font-['Newsreader'] text-lg italic text-[#182442] dark:text-indigo-300">Art Veda</span>
+<p class="mt-4 text-slate-400 dark:text-slate-600 font-['Inter'] text-sm tracking-wide">© 2024 Art Veda. The Digital Curator.</p>
+</div>
+<div class="flex gap-8 md:justify-end">
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="learninghub.html">Learning Hub</a>
+</div>
+</div>
+</footer>
+
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script>AppRoutes.redirectToAuthIfNotLoggedIn();</script>
+<script src="http://localhost:3000/backend/tutorial.js"></script>
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  const errEl = document.getElementById("detail-error");
+  const rootEl = document.getElementById("detail-root");
+
+  function setIntroParagraphs(text) {
+    const wrap = document.getElementById("detail-intro");
+    wrap.textContent = "";
+    const parts = String(text || "").split(/\n\n+/);
+    parts.forEach(function (p) {
+      const el = document.createElement("p");
+      el.textContent = p.trim();
+      if (el.textContent) wrap.appendChild(el);
+    });
+  }
+
+  function appendStepSection(step) {
+    const wrap = document.getElementById("detail-steps");
+    const section = document.createElement("section");
+    section.className = "border-l-2 border-primary/30 pl-6";
+
+    const h = document.createElement("h3");
+    h.className = "font-headline text-xl italic text-on-surface mb-3";
+    h.textContent =
+      (step.step_number != null ? String(step.step_number) + ". " : "") +
+      (step.title || "Step");
+    section.appendChild(h);
+
+    const body = document.createElement("div");
+    body.className = "article-body text-on-surface-variant";
+    String(step.content || "").split(/\n\n+/).forEach(function (para) {
+      const p = document.createElement("p");
+      p.textContent = para.trim();
+      if (p.textContent) body.appendChild(p);
+    });
+    section.appendChild(body);
+
+    if (step.image_url && String(step.image_url).trim()) {
+      const fig = document.createElement("figure");
+      fig.className = "mt-4";
+      const img = document.createElement("img");
+      img.src = step.image_url;
+      img.alt = step.title || "";
+      img.className = "rounded-lg w-full max-w-2xl object-cover";
+      fig.appendChild(img);
+      section.appendChild(fig);
+    }
+
+    wrap.appendChild(section);
+  }
+
+  async function run() {
+    if (!id) {
+      errEl.classList.remove("hidden");
+      return;
+    }
+
+    const tutorial = await getTutorialById(id);
+    if (!tutorial || tutorial.is_published === false) {
+      errEl.classList.remove("hidden");
+      return;
+    }
+
+    const [steps, author] = await Promise.all([
+      getSteps(id),
+      getUserById(tutorial.author_id),
+    ]);
+
+    const name =
+      author && author.username
+        ? author.username
+        : author && author.email
+          ? author.email
+          : "Artist";
+
+    document.getElementById("detail-hero-img").src =
+      tutorial.thumbnail_url || "";
+    document.getElementById("detail-hero-img").alt = tutorial.title || "";
+    document.getElementById("detail-title").textContent = tutorial.title || "";
+    document.getElementById("detail-meta").textContent =
+      (tutorial.category || "") +
+      (tutorial.category ? " · " : "") +
+      "Masterclass";
+
+    document.getElementById("detail-author").textContent = "with " + name;
+    document.getElementById("detail-duration-text").textContent =
+      formatDurationMinutes(tutorial.estimated_duration);
+    document.getElementById("detail-difficulty").textContent =
+      tutorial.difficulty_level || "";
+
+    const rating = tutorial.rating;
+    const ratingEl = document.getElementById("detail-rating");
+    if (rating != null && rating !== "") {
+      ratingEl.innerHTML =
+        '<span class="material-symbols-outlined text-sm" style="font-variation-settings: \'FILL\' 1;">star</span>' +
+        '<span class="text-xs font-bold italic">' +
+        Number(rating).toFixed(1) +
+        "</span>";
+    } else {
+      ratingEl.classList.add("hidden");
+    }
+
+    setIntroParagraphs(tutorial.description || "");
+
+    const stepsWrap = document.getElementById("detail-steps");
+    stepsWrap.textContent = "";
+    if (steps.length === 0) {
+      const p = document.createElement("p");
+      p.className = "text-on-surface-variant";
+      p.textContent = "No lesson steps have been published yet.";
+      stepsWrap.appendChild(p);
+    } else {
+      steps.forEach(appendStepSection);
+    }
+
+    rootEl.classList.remove("hidden");
+    document.title = (tutorial.title || "Tutorial") + " | Art Veda";
+  }
+
+  run().catch(function () {
+    errEl.classList.remove("hidden");
+  });
+})();
+</script>
+</body>
+</html>

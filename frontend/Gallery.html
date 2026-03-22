@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "inverse-primary": "#bac6ec",
+              "surface-container-high": "#e7e8e9",
+              "surface": "#f8f9fa",
+              "tertiary-fixed-dim": "#ffb4a4",
+              "secondary": "#5a5e6c",
+              "on-surface-variant": "#45464e",
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "secondary-container": "#dcdff0",
+              "on-secondary-fixed": "#171b27",
+              "on-tertiary-fixed": "#3e0500",
+              "tertiary": "#4f0900",
+              "outline": "#75777e",
+              "secondary-fixed-dim": "#c2c6d7",
+              "surface-dim": "#d9dadb",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7f2a18",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdad3",
+              "surface-tint": "#525e7f",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-container": "#f7856c",
+              "on-primary-container": "#98a4c9",
+              "tertiary-container": "#6f1e0e",
+              "surface-variant": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#3a4666",
+              "on-secondary-fixed-variant": "#424654",
+              "surface-container": "#edeeef",
+              "on-primary-fixed": "#0d1a38",
+              "inverse-surface": "#2e3132",
+              "inverse-on-surface": "#f0f1f2",
+              "outline-variant": "#c6c6ce",
+              "surface-bright": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "secondary-fixed": "#dfe2f3",
+              "primary-container": "#2e3a59",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-container": "#5e6271",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#bac6ec",
+              "primary-fixed": "#dae2ff",
+              "on-secondary": "#ffffff",
+              "primary": "#182442",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #191c1d;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-['Newsreader'] italic text-2xl font-bold text-[#182442] dark:text-indigo-300" href="feed.html">Art Veda</a>
+<div class="hidden md:flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="feed.html">Feed</a>
+<a class="text-[#182442] dark:text-indigo-300 font-bold border-b-2 border-[#182442] dark:border-indigo-400 pb-1" href="Gallery.html">Gallery</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="learninghub.html">Learning Hub</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="marketplace.html">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="profile.html">Profile</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:opacity-80 transition-opacity">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:opacity-80 transition-opacity">mail</span>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden cursor-pointer border border-outline-variant/20">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Portrait of a female artist smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpcJZJRX02560P_5BK58WF7_CNE5EWj51GLM_tESixOGwtsu1Zh6UVM6EhqXiSxdUpIsxSvUC-CirRXxM-k8FdQcJrYNgCGszCH4gjPomgowARfXSLBYKTjqv51LH8o9OucuwGvp_G_dlq9lVG_bnLFcdSCS43x_vFIAN9Y2GXNCu36qL9tKUERWUr03WgBgYn1TvIquCNyBBI3JBN6JtIT2j6UfjyAiWvdvNIF4cDMwWHt2fxrWQ_v-99CkFUF_kLNKxiYh8qRg8"/>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-32">
+<div class="max-w-screen-2xl mx-auto px-8">
+<!-- Breadcrumb-like status -->
+<div class="mb-12 flex items-center gap-4 text-sm font-label text-on-surface-variant">
+<span>Gallery</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Contemporary Surrealism</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-semibold">The Ethereal Gaze</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Main Artwork Stage -->
+<div class="lg:col-span-8 space-y-8">
+<div class="relative group bg-surface-container-low p-4 overflow-hidden">
+<div class="aspect-[4/5] bg-surface-container flex items-center justify-center relative shadow-[0_40px_60px_-15px_rgba(0,0,0,0.06)]">
+<img alt="The Ethereal Gaze" class="w-full h-full object-cover" data-alt="Modern abstract surrealist painting with deep indigo and terracotta hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk3edYhSoGHO1-dawPI2wnbod92I5lHwGIUqB_nXIH-9ENOyfr24i3_Qtu4peE5PUl3n_fn5uVVcB4mMEZSfuq14zpebNELGlbF8h-k84xGmtf9-awdXqydmcEZc-1mNysFZua8qz6XwPkafpng-R9xuSXSzg_NT2z51BDmidoJHKm_pW8Zwsv1F2mf4ekidsm-Mikf51mZM5eIYmHHLkG3KerYifh88NNGu7oXKL1xH9BkCiA-OWsO_g6dzmaWe08wfxIpOmDoO0"/>
+<!-- Floating Controls -->
+<div class="absolute top-6 right-6 flex flex-col gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+<button class="w-12 h-12 rounded-full glass-effect flex items-center justify-center text-primary hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+<button class="w-12 h-12 rounded-full glass-effect flex items-center justify-center text-primary hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Community Critique Section -->
+<section class="mt-20">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-headline italic text-3xl text-primary">Community Critique</h3>
+<button class="text-sm font-semibold uppercase tracking-widest text-primary border-b-2 border-primary pb-1">Write a Review</button>
+</div>
+<div class="space-y-12">
+<!-- Comment 1 -->
+<div class="flex gap-6 pb-8 border-b border-surface-container">
+<div class="w-12 h-12 rounded-full bg-surface-container-high shrink-0 overflow-hidden">
+<img alt="Reviewer" class="w-full h-full object-cover" data-alt="Portrait of a man in a professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEo0UknR1WgYPtfBDS8r9h7Eihphszs_o5N9gpTtm2y42s4qj2GICgOv3WVqEyNwoOmEm5WWs7hw3dH9CBUC0Q2tZ8M6b8lOclBEPc0RGazxxAeUPrRQD3GET9y4jDJjTkk8YhjoeqM1PuWMIXCQHzal2ZeEyI-MWjCCprB4J12Nuh3qr0vFCs4OIbszi94nH9-7HTCAiakSJZasSArt9adfamu7A2133vyBNevzkeNVQ-JeDV4SEu-qXQiAY0b96I8ehIfZOv5kM"/>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="font-bold text-sm">Julian Vance</span>
+<span class="text-xs text-on-surface-variant">2 days ago</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed font-body">The way the light fractures across the central focal point creates an incredible sense of movement. I'm particularly drawn to the contrast between the sharp geometric lines and the soft, organic gradients in the background.</p>
+<div class="flex items-center gap-4 mt-4">
+<button class="flex items-center gap-1 text-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+<span>12 Helpful</span>
+</button>
+<button class="text-xs text-on-surface-variant hover:text-primary transition-colors">Reply</button>
+</div>
+</div>
+</div>
+<!-- Comment 2 -->
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high shrink-0 overflow-hidden">
+<img alt="Reviewer" class="w-full h-full object-cover" data-alt="Portrait of a young woman artist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaOWzeVdzPpItSN72KFm-3f0e2P_4-GvV44QWoSSWL5E75XkR_qjorhLVeA4p0QWBNNaF-J6tZLVYLIXZQBmPXTKRzKPQiuMa828HQiGF_yoXblRFWK328ksaFx5IuvudbDav5xZk9HguJQXBTm3JCmgIDWAPRAjLs47JQtcdt9-Hal8hYSG46FSd_o6qIScsFYCI2DXzCKcechp7kace-e7B3WEVGdbWOJS-eZPX-8k-gC6kenKOsmT5-_YrnwuscI58QsqgBnvo"/>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="font-bold text-sm">Elena Rossi</span>
+<span class="text-xs text-on-surface-variant">5 days ago</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed font-body">A masterclass in textural balance. It feels both heavy and weightless simultaneously. Would love to see more from this series.</p>
+<div class="flex items-center gap-4 mt-4">
+<button class="flex items-center gap-1 text-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+<span>8 Helpful</span>
+</button>
+<button class="text-xs text-on-surface-variant hover:text-primary transition-colors">Reply</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Sidebar Details -->
+<aside class="lg:col-span-4 sticky top-32 space-y-12">
+<!-- Artwork Info -->
+<div class="space-y-6">
+<div class="space-y-2">
+<h1 class="font-headline text-5xl italic text-primary leading-tight">The Ethereal Gaze</h1>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img alt="Artist" class="w-full h-full object-cover" data-alt="Close up portrait of a creative professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE3PMiCeGYfUGRlDVtfofr_U6Q9ApOA389kslfMixQQb-6ECI8A-IjueRkNmnWH6m2hhnUiqBfi2mT7blAFyNfz4eaRNQNtsbn_AZLpQt62n9_PDavScFxwkjyI1BwB5mlAnUsn-F7SahHrIRLn4876KTLYzcJt-B-HkMthreShIXD9OVEvrzNw8U4eRWiKGJLUm-lV_jzRp_veljDG63Fvw_PLyQbbgsUQNX5ABOQLLwgQuXmW6HjlxQ4Ap3cwL50J0PMsA5D0Gg"/>
+</div>
+<span class="text-lg font-semibold text-primary">Sasha Valeri</span>
+<button class="ml-auto px-6 py-2 rounded-full border border-primary text-primary text-sm font-bold hover:bg-primary hover:text-on-primary transition-all duration-300">Follow</button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-y-4 pt-6 border-t border-surface-container">
+<div class="space-y-1">
+<span class="block text-xs uppercase tracking-widest text-on-surface-variant font-label">Medium</span>
+<span class="text-sm font-medium">Oil on Canvas</span>
+</div>
+<div class="space-y-1">
+<span class="block text-xs uppercase tracking-widest text-on-surface-variant font-label">Date</span>
+<span class="text-sm font-medium">2024</span>
+</div>
+<div class="space-y-1">
+<span class="block text-xs uppercase tracking-widest text-on-surface-variant font-label">Dimensions</span>
+<span class="text-sm font-medium">48 x 60 inches</span>
+</div>
+<div class="space-y-1">
+<span class="block text-xs uppercase tracking-widest text-on-surface-variant font-label">Location</span>
+<span class="text-sm font-medium">Berlin, Germany</span>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed pt-4 border-t border-surface-container">
+                            Exploring the boundary between consciousness and digital abstraction, this piece captures the fleeting moment of realization. Part of the 'Curated Echoes' collection, it represents a pivot toward more structured surrealism.
+                        </p>
+</div>
+<!-- Marketplace Integration -->
+<div class="p-8 bg-surface-container-low space-y-6">
+<div class="flex items-center justify-between">
+<span class="text-sm font-bold uppercase tracking-tighter">Availability</span>
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary text-xs font-bold rounded-full">Rare Original</span>
+</div>
+<div class="space-y-1">
+<span class="text-3xl font-bold text-primary">$12,400</span>
+<span class="block text-xs text-on-surface-variant">Includes certificate of authenticity</span>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-primary text-on-primary rounded-full font-bold flex items-center justify-center gap-2 hover:bg-primary-container transition-colors duration-300 shadow-xl shadow-primary/10">
+<span class="material-symbols-outlined">shopping_bag</span>
+                                Inquire about Original
+                            </button>
+<button class="w-full py-4 bg-white text-primary border border-outline-variant/30 rounded-full font-bold hover:bg-surface-container-high transition-colors duration-300">
+                                Buy Limited Print ($250)
+                            </button>
+</div>
+</div>
+<!-- Social Interactions -->
+<div class="flex items-center justify-around py-4 border-y border-surface-container">
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-tertiary group-hover:fill-tertiary transition-all" data-weight="fill">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">1.2k</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-all">bookmark</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Save</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-all">share</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Share</span>
+</button>
+</div>
+</aside>
+</div>
+<!-- Related Artworks -->
+<section class="mt-32">
+<div class="flex items-center justify-between mb-12">
+<h2 class="font-headline text-4xl italic text-primary">More from Sasha Valeri</h2>
+<a class="text-sm font-bold text-primary hover:underline" href="#">View All Collection</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Related Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Related Work 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract painting with soft pink and grey tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArmlN-med5XuahEPDL6mFG2o_n5SHP7GWJYve7HP79ik4pc8gXkuj2lfDUADnQma1RiWYoTF935oY3w_kiL78Rjo2d_3vBfO1-Sig-k2Q6CjZlHflssGWgx7w7IRh6nkTvur5QdH-Ra9jFNoH9RsW517w7jIb6zxVlZTvoLagPA6AH8glhKFW23HwVZ1MVI3EoGJgC_xBM_2CbTeioW9So7Yjh4Q-Ws7UlbPkppJHvdzplz-8e7CtVyGe2zCwl-lhI297i6SSVI4k"/>
+</div>
+<h4 class="font-bold text-sm">Quiet Echoes</h4>
+<span class="text-xs text-on-surface-variant">Oil on Canvas</span>
+</div>
+<!-- Related Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Related Work 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Dynamic painting with bold strokes of blue and orange" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-rBqSrAZ_H93UswxYSpgoYZrpLjw86LrLBFdFjXl7FgNS4NhZqKHskNoHp2d5r4B9GsVUzi9uzPtnckcJMapEuiGQzTAQdW7hXPJ9QhO11Ka1svpfM5Zb_6zC0uJqDMSQ9Nv9Lg97N-Pp_KHY1NDG6ToltOkL47ZjVUSD-2fW535aKsjckGgvQlRm38yRmfE78sC_N2oDYcW8OBlZHVeN82V_2FUL0HzT6BlAznPFOQyE9UUaJX6UeyrigwL6zP2lh5BUhVSVaXo"/>
+</div>
+<h4 class="font-bold text-sm">Midnight Pulse</h4>
+<span class="text-xs text-on-surface-variant">Acrylic</span>
+</div>
+<!-- Related Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Related Work 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract portrait with surreal elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq_FEz03v30Na6LzRXw0-Zpq81rIArbsx0oLe7rDnPeeg8WU_usCES0yOpWyLdLdP2cdZZl_zZ_sy4GLjysKKewJXyiy-ZAGIU-X3eIHuTylpnv_19vqCmUqlbly0D_TbBvCMc0lTT22bB3cU4xmliFe4ADdUudF4dMQ0iZOZDOg0ZK0h5wEeCgXtsyY7E9c5l5L7dFVVt6Mtl19C7AMfLimNTDKenuHE0WOWfOOIQjWtZVtICCpjBXXFr1hOf9sCH7LMVuZjbwgs"/>
+</div>
+<h4 class="font-bold text-sm">Fragmented Soul</h4>
+<span class="text-xs text-on-surface-variant">Mixed Media</span>
+</div>
+<!-- Related Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low mb-4 overflow-hidden">
+<img alt="Related Work 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist abstract art with geometric shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuuXaooC6gqkpA8dNFqjA_zvgu93k0akghFuuMiT9z51uMlu51tuOCZ9IceCtnajMuBK6jxmjZDLDO3NynEgF-QkL7WeIhd4wJWbhJuEVYscm13N4ieBOuNzuBuoo9piMOvgDrtB0Nl9IM3DBfuVNnvDq1FTymXkSx7j6bGikNfP9MCsBDlEc_ijxg-MepYvgamixUgTM8oVYa2V9DqukZediq2DspsUY-TKNMTyf7QOFx17nIOX95M4szwIiJZ2T2sqWC9E4IMc4"/>
+</div>
+<h4 class="font-bold text-sm">Linear Silence</h4>
+<span class="text-xs text-on-surface-variant">Oil on Board</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f8f9fa] dark:bg-slate-950 w-full py-12 border-t border-slate-200/50 dark:border-slate-800/50">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 max-w-7xl mx-auto items-center">
+<div>
+<span class="font-['Newsreader'] text-lg italic text-[#182442] dark:text-indigo-300">Art Veda.</span>
+<p class="font-['Inter'] text-sm tracking-wide mt-2 text-slate-400 dark:text-slate-600">© 2024 Art Veda. The Digital Curator.</p>
+</div>
+<div class="flex gap-8 md:justify-end">
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">About</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Blog</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Help</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Press</a>
+</div>
+</div>
+</footer>
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script>AppRoutes.redirectToAuthIfNotLoggedIn();</script>
+<!-- Bottom Action Tray (Curator Tray) - Visible on small screens -->
+<div class="md:hidden fixed bottom-6 left-6 right-6 h-16 glass-effect rounded-full shadow-2xl flex items-center justify-between px-8 z-50 border border-white/20">
+<button class="material-symbols-outlined text-primary">favorite</button>
+<button class="material-symbols-outlined text-primary">bookmark</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest">Inquire</button>
+<button class="material-symbols-outlined text-primary">share</button>
+</div>
+</body></html>

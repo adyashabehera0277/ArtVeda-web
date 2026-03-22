@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Art Veda | Discovery Feed</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "inverse-primary": "#bac6ec",
+              "surface-container-high": "#e7e8e9",
+              "surface": "#f8f9fa",
+              "tertiary-fixed-dim": "#ffb4a4",
+              "secondary": "#5a5e6c",
+              "on-surface-variant": "#45464e",
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "secondary-container": "#dcdff0",
+              "on-secondary-fixed": "#171b27",
+              "on-tertiary-fixed": "#3e0500",
+              "tertiary": "#4f0900",
+              "outline": "#75777e",
+              "secondary-fixed-dim": "#c2c6d7",
+              "surface-dim": "#d9dadb",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#7f2a18",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdad3",
+              "surface-tint": "#525e7f",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-container": "#f7856c",
+              "on-primary-container": "#98a4c9",
+              "tertiary-container": "#6f1e0e",
+              "surface-variant": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#3a4666",
+              "on-secondary-fixed-variant": "#424654",
+              "surface-container": "#edeeef",
+              "on-primary-fixed": "#0d1a38",
+              "inverse-surface": "#2e3132",
+              "inverse-on-surface": "#f0f1f2",
+              "outline-variant": "#c6c6ce",
+              "surface-bright": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "secondary-fixed": "#dfe2f3",
+              "primary-container": "#2e3a59",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-container": "#5e6271",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#bac6ec",
+              "primary-fixed": "#dae2ff",
+              "on-secondary": "#ffffff",
+              "primary": "#182442",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 60px -15px rgba(25, 28, 29, 0.06);
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #191c1d;
+            font-family: 'Inter', sans-serif;
+        }
+        .feed-like-btn[data-liked="1"] .feed-like-icon {
+            color: #ba1a1a;
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-['Newsreader'] italic text-2xl font-bold text-[#182442] dark:text-indigo-300" href="feed.html">Art Veda</a>
+<div class="hidden md:flex gap-8">
+<a class="text-[#182442] dark:text-indigo-300 font-bold border-b-2 border-[#182442] dark:border-indigo-400 pb-1" href="feed.html">Feed</a>
+<!-- <a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="Gallery.html">Gallery</a> -->
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="learninghub.html">Learning Hub</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="marketplace.html">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="profile.html">Profile</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-sm">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-sm w-64 focus:ring-1 focus:ring-primary outline-none" placeholder="Search curated art..." type="text"/>
+</div>
+<div class="flex gap-4 items-center">
+<button type="button" class="hover:opacity-80 transition-opacity duration-300"><span class="material-symbols-outlined text-primary" data-icon="mail">mail</span></button>
+<a href="profile.html" class="hover:opacity-80 transition-opacity duration-300 inline-flex" title="Go to profile" aria-label="Go to profile">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</a>
+<a href="profile.html" class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant/30 shrink-0 hover:ring-2 hover:ring-primary/40 transition-shadow" title="Your profile" aria-label="Your profile">
+<img alt="User profile avatar" data-alt="Close up portrait of a creative professional artist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPQAvVBMWqWm-0QMgnaTQ7HyEKEnaMj1UE2rjSZjPNuRB1ZjuvqpvzZoH6ykh81A5S8oRCU0o9DuCpaRpfiLi_QvrmMsnnsHBK4sLNBgIyL6wyuNEbVjlCz49FDwky2MwevesY1Qh4QIIIZTU9hg-qalPOKXukk761SqV7VpV3WwDMpNOi712HF1kPE1ExBUwdWPHkqwu3J3OpFkOp9CDO3nj8I4DVEZFjgePJK2167iI0bs3uLkoS-teBqjeHSNhrqOqgGq2bqoI"/>
+</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Layout -->
+<main class="pt-24 pb-20 px-8 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Sidebar Navigation & Tools (Left) -->
+<aside class="hidden lg:block lg:col-span-2 space-y-10">
+<div class="space-y-6">
+<h3 class="font-headline italic text-xl text-primary">Explore</h3>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-3 text-sm font-medium hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="trending_up">trending_up</span> Trending Now
+                    </a>
+<a class="flex items-center gap-3 text-sm font-medium hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="auto_awesome">auto_awesome</span> New Releases
+                    </a>
+<a class="flex items-center gap-3 text-sm font-medium hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="stars">stars</span> Featured Artists
+                    </a>
+<a class="flex items-center gap-3 text-sm font-medium hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="collections">collections</span> Curated Lists
+                    </a>
+</nav>
+</div>
+<div class="space-y-6 pt-6">
+<h3 class="font-headline italic text-xl text-primary">Active Critiques</h3>
+<div class="space-y-4">
+<div class="p-4 rounded-lg bg-surface-container-low border-l-2 border-tertiary">
+<p class="text-xs font-bold text-tertiary mb-1">CONCEPT ART</p>
+<p class="text-sm font-medium line-clamp-2">"Anatomical feedback on the dragon's wing structure?"</p>
+<p class="text-[10px] text-outline mt-2">12 new comments</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low border-l-2 border-primary">
+<p class="text-xs font-bold text-primary mb-1">COLOR THEORY</p>
+<p class="text-sm font-medium line-clamp-2">"Atmospheric perspective check on this landscape."</p>
+<p class="text-[10px] text-outline mt-2">8 new comments</p>
+</div>
+</div>
+</div>
+<div class="pt-6">
+<a href="profile.html?upload=1" class="w-full bg-primary text-on-primary py-3 rounded-full font-bold text-sm hover:opacity-90 transition-all flex items-center justify-center gap-2 editorial-shadow no-underline text-center">
+<span class="material-symbols-outlined text-lg" data-icon="add_circle">add_circle</span>
+                    Upload Art
+                </a>
+</div>
+</aside>
+<!-- Discovery Feed (Center) — GET /artworks (sorted), joined to users + artist_profiles by artist_id -->
+<section class="lg:col-span-7 space-y-8" aria-label="Artwork feed">
+<p id="feed-loading" class="text-sm text-outline">Loading artwork feed…</p>
+<p id="feed-error" class="hidden text-sm text-error font-medium"></p>
+<div id="feed-artwork-list" class="space-y-14"></div>
+</section>
+<!-- Community & Trending (Right Sidebar) -->
+<aside class="hidden lg:block lg:col-span-3 space-y-12">
+<!-- Trending Tags -->
+<div class="space-y-6 bg-surface-container-low p-6 rounded-lg">
+<h3 class="font-headline italic text-xl text-primary">Trending Tags</h3>
+<div class="flex flex-wrap gap-2">
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#GenerativeArt</a>
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#MattePainting</a>
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#CharacterDesign</a>
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#NFTArt</a>
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#Surrealism</a>
+<a class="px-3 py-1.5 bg-white rounded-full text-xs font-medium hover:bg-primary hover:text-white transition-colors" href="#">#Voxel</a>
+</div>
+</div>
+<!-- Featured Collections -->
+<div class="space-y-6">
+<h3 class="font-headline italic text-xl text-primary">Featured Collections</h3>
+<div class="space-y-4">
+<div class="group cursor-pointer">
+<div class="flex gap-1 h-32 mb-2">
+<img alt="Collection" class="w-2/3 h-full object-cover" data-alt="Colorful abstract oil painting textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh271Yp3Z_AwnkkNkAPGxiWPkChh2YamzliNUYWkQGze4g0fxHLPNVxtCgVrceM6flqpKBTmq95lJNaG4WHGOFKI8QfUMPY71tOET-10mrPS4P8wIKnzLMmFlNmPLSvL6ufKMKOxh7eAnPmKOmLcM1cdBInx_9PWKa9xnBk-lNR_fw7pdKWJz7xNY7KuWwsQ8DlGyDDgpEZ58szDjAyzMKiC-7_P1YB04SVP1aaIoT3xzFR7022enDxugbnMMumbHf8R7ozqWuXRE"/>
+<div class="w-1/3 flex flex-col gap-1">
+<img alt="Collection" class="h-1/2 object-cover" data-alt="Abstract watercolor flower details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7KWOzh9udExaDkaSyRzXdKNftNMJImJ4SKbuQ9n-dtbbWXQ5LsNZ_aK7ObRoxcRN6oZy7bGhwchiM3CcEIuLWaR_s8tOAsL1h7qEqXmc8uBOYlC5ATyaW4Ran31enTH983_XqadgPB6zE4BaE8lUesIcHwHSaKkkk_aowH3Rnj5l5ep2fOhOzSiIzwqxapyq-xlgnr3z1ebvRrgN2fV09YPIa2m_JDxY4oRdAjpvgFj4WMzpM2QJWE3jO6WiGpewMXMGPbsFthuk"/>
+<img alt="Collection" class="h-1/2 object-cover" data-alt="Macro paint brush strokes texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqqffaP4LewC1ZjOTadRllswzGFZ2yxfii4549Pe5O8tk35T0kM_4dRqQy3jnjP0FkAB8fnO4NqTwA79un4J4nRC4tNIPf8JDd_pcch1C2nQI7m9TX_1KlJSG1RYjSiZttcZMfKNM53R_OJXWjgL-MeP8O4yM_geTL80GybgEw2dTgx98z6PLLbtpYZEc6GSdLPEOGyMEjHh7hAlOyLjn6MZeNVb9vKavyEziDnm6PhH70dxmS1o4LfX0IGyotknHi-2UMK4W6UM0"/>
+</div>
+</div>
+<p class="text-sm font-bold group-hover:text-primary transition-colors">Tactile Realism</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">24 items • Curated by Admin</p>
+</div>
+<div class="group cursor-pointer">
+<div class="flex gap-1 h-32 mb-2">
+<img alt="Collection" class="w-2/3 h-full object-cover" data-alt="Vibrant digital illustration of space landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4EOKhN4Auo0Filu9vYHK29KzV7wpig-mZSjDFdpNhBaZt0bAA07wwDzUDfKgV6DfuLXDxqGAXfq4fYxnSstkaOae9QWtagRsTy6MVjIziQUSMGPzpunko3BF0CtFkB_ixTZ9EusNYZeF2DeIaKt-i8X-dbwPjKHs5tRFLkjT5OJtCCez3L-zLy-16SHn8gcQM6aM8ejn0RemndaCTkLNIqdB3s06Qrsx5xanGJW_6MiUhfIOuLcoXFw89MrIOxbC_j17BzUSoV7g"/>
+<div class="w-1/3 flex flex-col gap-1">
+<img alt="Collection" class="h-1/2 object-cover" data-alt="Glowing nebula concept art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPFgyrImgSvdvsqJF2F7Rvih42Q6uZ1GjaBh3edPJOHpp6TrSZ3ZWDZwuCZ9-1TGUk6kWPMOU8QaQ2y5f4U4mkKoyb5ZqEaWjrsAlCUNJ5u6PK5IIebVOT3LI6wdIZLVxm6GgplW2kk4QFiY5Xoaq0qONLaISlph7YYCQlcv_QNXI9ZC5JxdUkRQQhq33X0IVheYf1hSd6YjQ2w78ZjPt4w4WAvz6npOAQewa00dOG3LbMPbRB52f1aoGg3-iPggzG2M6moUiDk6c"/>
+<img alt="Collection" class="h-1/2 object-cover" data-alt="Star field with futuristic ship silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPzlY80_h70v_zfpWTqiGtrXCfLRAYod6UFK4zYy9Ib5Q4UPK-sJ6WUxMzVDt8WMakMERnZ4o99jrgqNtxc45Yvmrca2S189mLrGT-fiEPibJ5Utjjikf5bwtHHbNnqn2KfzzCk83ZWh0ETIYPsDyBUstFu2ANAVYauuCyuxc4K3yvOxGbJXSGlX22VysgvdrCcRWsI2sEbuLZQUEceNCElngGitDDcyn4oODPXkJONEOtJLm5x0xA_Yebwd4tqBOytME0m_b_XPo"/>
+</div>
+</div>
+<p class="text-sm font-bold group-hover:text-primary transition-colors">Cosmic Horizons</p>
+<p class="text-[10px] text-outline uppercase tracking-wider">18 items • Curated by Sarah J.</p>
+</div>
+</div>
+</div>
+<!-- Promotion CTA -->
+<div class="bg-primary-container p-8 text-center editorial-shadow relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline text-white text-2xl mb-4 italic">Learn the Craft</h4>
+<p class="text-on-primary-container text-sm mb-6 font-body">Get unlimited access to masterclasses from industry legends.</p>
+<button class="bg-white text-primary px-6 py-2 rounded-full font-bold text-xs uppercase tracking-widest hover:scale-105 transition-transform">Join the Hub</button>
+</div>
+<div class="absolute -bottom-10 -right-10 w-32 h-32 bg-tertiary/20 rounded-full blur-2xl"></div>
+</div>
+</aside>
+</main>
+<!-- Footer Section -->
+<footer class="bg-[#f8f9fa] dark:bg-slate-950 w-full py-12 border-t border-slate-200/50 dark:border-slate-800/50 transition-all duration-300 ease-in-out">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 max-w-7xl mx-auto">
+<div class="space-y-4">
+<p class="font-['Newsreader'] text-lg italic text-[#182442] dark:text-indigo-300">Art Veda</p>
+<p class="font-['Inter'] text-sm tracking-wide text-slate-400 dark:text-slate-600 max-w-xs">Connecting artists and collectors in a curated digital space designed for the intellectual creative.</p>
+<p class="font-['Inter'] text-sm tracking-wide text-slate-400 dark:text-slate-600">© 2024 Art Veda. The Digital Curator.</p>
+</div>
+<div class="flex md:justify-end gap-12">
+<div class="space-y-4">
+<h5 class="text-xs font-bold text-[#182442] dark:text-indigo-400 uppercase tracking-widest">Platform</h5>
+<ul class="space-y-2">
+<li><a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm" href="#">About</a></li>
+<li><a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm" href="#">Blog</a></li>
+<li><a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm" href="#">Help</a></li>
+<li><a class="text-slate-400 dark:text-slate-600 hover:text-[#182442] dark:hover:text-slate-300 transition-colors font-['Inter'] text-sm" href="#">Press</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="text-xs font-bold text-[#182442] dark:text-indigo-400 uppercase tracking-widest">Social</h5>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-tertiary transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-tertiary transition-colors" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-tertiary transition-colors" data-icon="alternate_email">alternate_email</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white/80 backdrop-blur-xl z-50 px-4 py-4 flex justify-between items-center shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<a class="text-primary flex flex-col items-center gap-1 min-w-0" href="feed.html">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold">Feed</span>
+</a>
+<a class="text-outline flex flex-col items-center gap-1 min-w-0 text-[#75777e]" href="Gallery.html">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[10px] font-bold">Gallery</span>
+</a>
+<a class="bg-primary text-white w-12 h-12 rounded-full -mt-10 flex items-center justify-center editorial-shadow shrink-0" href="learninghub.html" title="Learning Hub">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+</a>
+<a class="text-outline flex flex-col items-center gap-1 min-w-0 text-[#75777e]" href="marketplace.html">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="text-[10px] font-bold">Market</span>
+</a>
+<a class="text-outline flex flex-col items-center gap-1 min-w-0 text-[#75777e]" href="profile.html">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script>
+  AppRoutes.redirectToAuthIfNotLoggedIn();
+</script>
+<script src="feed.js"></script>
+</body></html>

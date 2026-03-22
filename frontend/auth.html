@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Art Veda | Sign In</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-high": "#282a2b",
+            "inverse-on-surface": "#2e3132",
+            "on-background": "#e1e3e4",
+            "tertiary-fixed": "#ffdad3",
+            "primary-container": "#2e3a59",
+            "background": "#111415",
+            "secondary-fixed": "#dfe2f3",
+            "on-secondary": "#2c303d",
+            "surface-bright": "#373a3b",
+            "on-error": "#690005",
+            "outline": "#8f9098",
+            "on-primary": "#23304e",
+            "surface": "#111415",
+            "on-surface": "#e1e3e4",
+            "on-error-container": "#ffdad6",
+            "primary-fixed-dim": "#bac6ec",
+            "on-surface-variant": "#c6c6ce",
+            "on-primary-container": "#98a4c9",
+            "on-primary-fixed": "#0d1a38",
+            "inverse-surface": "#e1e3e4",
+            "secondary-fixed-dim": "#c2c6d7",
+            "surface-dim": "#111415",
+            "surface-container-lowest": "#0c0f10",
+            "secondary-container": "#424654",
+            "on-primary-fixed-variant": "#3a4666",
+            "surface-container-highest": "#323536",
+            "on-secondary-fixed": "#171b27",
+            "on-secondary-container": "#b1b4c5",
+            "outline-variant": "#45464e",
+            "tertiary-fixed-dim": "#ffb4a4",
+            "tertiary-container": "#6f1e0e",
+            "surface-tint": "#bac6ec",
+            "surface-container-low": "#191c1d",
+            "error": "#ffb4ab",
+            "primary": "#bac6ec",
+            "on-tertiary-fixed": "#3e0500",
+            "on-tertiary": "#601405",
+            "surface-variant": "#323536",
+            "surface-container": "#1d2021",
+            "on-secondary-fixed-variant": "#424654",
+            "error-container": "#93000a",
+            "inverse-primary": "#525e7f",
+            "primary-fixed": "#dae2ff",
+            "on-tertiary-container": "#f7856c",
+            "secondary": "#c2c6d7",
+            "on-tertiary-fixed-variant": "#7f2a18",
+            "tertiary": "#ffb4a4"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Inter", "sans-serif"],
+            "label": ["Inter", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-panel {
+      background: rgba(12, 15, 16, 0.8);
+      backdrop-filter: blur(20px);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .primary-gradient-btn {
+      background: linear-gradient(135deg, #243a6b 0%, #3d5285 100%);
+      color: #f8f9ff !important;
+      border: 1px solid rgba(186, 198, 236, 0.55);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+      min-height: 52px;
+      letter-spacing: 0.12em;
+    }
+    .primary-gradient-btn:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+    }
+    input:focus {
+      outline: none;
+      border-bottom-color: #bac6ec !important;
+    }
+    .auth-view-hidden { display: none !important; }
+    #login-role-row,
+    #register-role-toggle {
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .auth-link-btn {
+      color: #dae2ff !important;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      min-height: 44px;
+      padding: 0.25rem 0.5rem;
+      display: inline-flex;
+      align-items: center;
+    }
+    .auth-link-btn:hover {
+      color: #ffffff !important;
+    }
+    .glass-panel label {
+      color: #d8dae6;
+    }
+    .glass-panel input[type="text"],
+    .glass-panel input[type="password"] {
+      color: #f0f2f7 !important;
+    }
+    .glass-panel input::placeholder {
+      color: rgba(200, 202, 214, 0.8);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col">
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="text-xl font-bold tracking-tight text-indigo-950 dark:text-indigo-100 uppercase">
+      Art Veda
+    </div>
+<div class="hidden md:flex gap-8">
+<span class="font-serif italic text-2xl Newsreader text-indigo-900 dark:text-indigo-400">The Editorial Curator</span>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center pt-20 px-4 md:px-0">
+<div class="w-full max-w-5xl flex flex-col md:flex-row shadow-2xl overflow-hidden min-h-[600px]">
+<div class="hidden md:block md:w-1/2 relative bg-surface-container-low overflow-hidden">
+<img alt="Abstract oil painting" class="absolute inset-0 w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd-1QjI041jqcbuntnT8LYwtpjy8biqDgM4x3QkXTgEM2WBEzQsQDRgia1Sklba1tfo32_SPBZ3JVeTd97XLI_ZLPmUzkP3FhI7Sw1GOFPRhTO83YRkiRFCBK4IGpvxvoYHOzsbDP0ZMnUrbnWIHQkKSG8ZuAyS6irV808DfqI7dUiAMuhBkPJLpbp77KHa13nJlCrvnzouqJBItgiMTHkpqzG_bPa5yjIhpFlRabQE4qm6MRuOrddZvSHKFqdhZSeO_N-W9SP2uo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-12 left-12 right-12">
+<h2 class="font-headline italic text-4xl mb-4 leading-tight">Curating the extraordinary for the discerning eye.</h2>
+<p class="text-on-surface-variant font-light tracking-wide max-w-md">Join a community where digital curation meets fine art expertise.</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 glass-panel p-8 md:p-16 flex flex-col justify-center">
+<div id="view-login" class="auth-view">
+<div class="mb-10 text-center md:text-left">
+<h1 class="font-headline italic text-4xl mb-2">Welcome</h1>
+<p class="text-on-surface-variant font-light text-sm tracking-widest uppercase">Select your path in the gallery</p>
+</div>
+<div class="flex gap-2 p-1 bg-surface-container-high mb-8 rounded-full" id="login-role-row" role="group" aria-label="Open sign up as">
+<button type="button" id="login-pill-user" class="flex-1 min-h-[44px] rounded-full text-sm font-medium transition-all duration-300 bg-primary-container text-on-primary-container hover:opacity-95">
+            Art Collector
+          </button>
+<button type="button" id="login-pill-artist" class="flex-1 min-h-[44px] rounded-full text-sm font-medium transition-all duration-300 text-on-surface border border-outline-variant/50 bg-surface-container/90 hover:border-primary/50">
+            Artist
+          </button>
+</div>
+<p class="text-on-surface-variant text-xs mb-6 -mt-4 text-center md:text-left">Tap a role to open sign up with that path, or sign in below.</p>
+<form id="form-login" class="space-y-8">
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold" for="login-email">Email Address</label>
+<input id="login-email" name="email" class="w-full bg-transparent border-0 border-b-2 border-outline-variant py-3 px-0 placeholder:text-surface-variant focus:ring-0 transition-colors text-on-surface" placeholder="curator@artveda.com" type="text" autocomplete="username"/>
+</div>
+<div class="relative">
+<div class="flex justify-between items-end">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold" for="login-password">Password</label>
+<a class="text-[10px] uppercase tracking-tighter text-primary mb-2 hover:opacity-90" href="#">Forgot?</a>
+</div>
+<input id="login-password" name="password" class="w-full bg-transparent border-0 border-b-2 border-outline-variant py-3 px-0 placeholder:text-surface-variant focus:ring-0 transition-colors text-on-surface" placeholder="••••••••" type="password" autocomplete="current-password"/>
+</div>
+<button class="w-full primary-gradient-btn py-4 rounded-full font-semibold tracking-widest uppercase text-sm hover:scale-[1.01] active:scale-[0.99] transition-all" type="submit">
+            Login
+          </button>
+</form>
+<div class="mt-10 text-center">
+<p class="text-on-surface-variant text-xs tracking-wide">
+            Don't have an account?
+            <button type="button" id="btn-show-register" class="auth-link-btn ml-1 bg-transparent border-0 cursor-pointer font-inherit">Sign Up</button>
+</p>
+</div>
+</div>
+<div id="view-register" class="auth-view auth-view-hidden">
+<div class="mb-10 text-center md:text-left">
+<h1 class="font-headline italic text-4xl mb-2">Create account</h1>
+<p class="text-on-surface-variant font-light text-sm tracking-widest uppercase">Choose your role and join the gallery</p>
+</div>
+<div class="flex gap-2 p-1 bg-surface-container-high mb-8 rounded-full" id="register-role-toggle" role="group" aria-label="Account type">
+<button type="button" id="role-user" class="flex-1 min-h-[44px] rounded-full text-sm font-medium transition-all duration-300 bg-primary-container text-on-primary-container" data-role="user">
+            Art Collector
+          </button>
+<button type="button" id="role-artist" class="flex-1 min-h-[44px] rounded-full text-sm font-medium transition-all duration-300 text-on-surface border border-outline-variant/50 bg-surface-container/90 hover:border-primary/50" data-role="artist">
+            Artist
+          </button>
+</div>
+<form id="form-register" class="space-y-6">
+<input type="hidden" id="reg-role" name="role" value="user"/>
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold" for="reg-username">Username</label>
+<input id="reg-username" name="username" class="w-full bg-transparent border-0 border-b-2 border-outline-variant py-3 px-0 placeholder:text-surface-variant focus:ring-0 transition-colors text-on-surface" placeholder="Your display name" type="text" autocomplete="username"/>
+</div>
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold" for="reg-email">Email Address</label>
+<input id="reg-email" name="email" class="w-full bg-transparent border-0 border-b-2 border-outline-variant py-3 px-0 placeholder:text-surface-variant focus:ring-0 transition-colors text-on-surface" placeholder="curator@artveda.com" type="text" autocomplete="email"/>
+</div>
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold" for="reg-password">Password</label>
+<input id="reg-password" name="password" class="w-full bg-transparent border-0 border-b-2 border-outline-variant py-3 px-0 placeholder:text-surface-variant focus:ring-0 transition-colors text-on-surface" placeholder="••••••••" type="password" autocomplete="new-password"/>
+</div>
+<button class="w-full primary-gradient-btn py-4 rounded-full font-semibold tracking-widest uppercase text-sm hover:scale-[1.01] active:scale-[0.99] transition-all" type="submit">
+            Register
+          </button>
+</form>
+<div class="mt-10 text-center">
+<p class="text-on-surface-variant text-xs tracking-wide">
+            Already have an account?
+            <button type="button" id="btn-show-login" class="auth-link-btn ml-1 bg-transparent border-0 cursor-pointer font-inherit">Sign In</button>
+</p>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/20">
+<p class="text-[10px] text-center uppercase tracking-[0.2em] text-surface-variant">Secure Authentication via Art Veda Vault</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 flex flex-col md:flex-row justify-between items-center px-12 py-8 w-full border-t border-slate-200/10">
+<div class="font-sans text-xs uppercase tracking-widest Inter text-indigo-900 dark:text-indigo-400 mb-4 md:mb-0">
+      © 2024 The Editorial Curator. All rights reserved.
+    </div>
+<div class="flex gap-8">
+<a class="font-sans text-xs uppercase tracking-widest Inter text-slate-400 dark:text-slate-600 hover:text-indigo-500 transition-colors" href="#">Terms</a>
+<a class="font-sans text-xs uppercase tracking-widest Inter text-slate-400 dark:text-slate-600 hover:text-indigo-500 transition-colors" href="#">Privacy</a>
+<a class="font-sans text-xs uppercase tracking-widest Inter text-slate-400 dark:text-slate-600 hover:text-indigo-500 transition-colors" href="#">Support</a>
+</div>
+</footer>
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script src="auth-page.js"></script>
+</body>
+</html>

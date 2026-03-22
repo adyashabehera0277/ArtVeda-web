@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Buy | Marketplace | Art Veda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #191c1d;
+        }
+        .serif-title {
+            font-family: 'Newsreader', serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-background": "#191c1d",
+                "inverse-primary": "#bac6ec",
+                "surface-container-high": "#e7e8e9",
+                "surface": "#f8f9fa",
+                "tertiary-fixed-dim": "#ffb4a4",
+                "secondary": "#5a5e6c",
+                "on-surface-variant": "#45464e",
+                "background": "#f8f9fa",
+                "error": "#ba1a1a",
+                "secondary-container": "#dcdff0",
+                "on-secondary-fixed": "#171b27",
+                "on-tertiary-fixed": "#3e0500",
+                "tertiary": "#4f0900",
+                "outline": "#75777e",
+                "secondary-fixed-dim": "#c2c6d7",
+                "surface-dim": "#d9dadb",
+                "on-primary": "#ffffff",
+                "error-container": "#ffdad6",
+                "on-tertiary-fixed-variant": "#7f2a18",
+                "on-error": "#ffffff",
+                "tertiary-fixed": "#ffdad3",
+                "surface-tint": "#525e7f",
+                "surface-container-low": "#f3f4f5",
+                "on-tertiary-container": "#f7856c",
+                "on-primary-container": "#98a4c9",
+                "tertiary-container": "#6f1e0e",
+                "surface-variant": "#e1e3e4",
+                "on-error-container": "#93000a",
+                "on-primary-fixed-variant": "#3a4666",
+                "on-secondary-fixed-variant": "#424654",
+                "surface-container": "#edeeef",
+                "on-primary-fixed": "#0d1a38",
+                "inverse-surface": "#2e3132",
+                "inverse-on-surface": "#f0f1f2",
+                "outline-variant": "#c6c6ce",
+                "surface-bright": "#f8f9fa",
+                "on-surface": "#191c1d",
+                "secondary-fixed": "#dfe2f3",
+                "primary-container": "#2e3a59",
+                "surface-container-highest": "#e1e3e4",
+                "on-secondary-container": "#5e6271",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed-dim": "#bac6ec",
+                "primary-fixed": "#dae2ff",
+                "on-secondary": "#ffffff",
+                "primary": "#182442",
+                "on-tertiary": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Newsreader"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<nav class="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-['Newsreader'] italic text-2xl font-bold text-[#182442] dark:text-indigo-300" href="feed.html">Art Veda</a>
+<div class="hidden md:flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="feed.html">Feed</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="Gallery.html">Gallery</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="learninghub.html">Learning Hub</a>
+<a class="text-[#182442] dark:text-indigo-300 font-bold border-b-2 border-[#182442] dark:border-indigo-400 pb-1" href="marketplace.html">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-['Inter'] hover:text-[#182442] dark:hover:text-white transition-colors" href="profile.html">Profile</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-80 transition-opacity">notifications</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-80 transition-opacity">mail</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/20">
+<img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIauLZJxFfAZ0VULhBA2AzuughDyjgp9YeN1gvm8K5UDwWDhtHv8CA-kcDbuJnYdv34dsI4ypI5ArziOdgdEIXJFOTqVFIHvjjdu3dmAXOH7IV7S48pveXHxpkLe6p6dCcJBriH2F9mtgZjsB82Zxjp7xmwtbxXk9zNmbf815ZdbfP_-eniMCc3XPBKA86f7DQ8ezmUxKyO3m92d-R-XZOSaxNMJJcX8F5Jm5I3LZaQABmmYLdEYG3TSmC8LZTcm_ERPAX2e9A72w"/>
+</div>
+</div>
+</div>
+</nav>
+
+<main class="pt-24 pb-20 px-8 max-w-4xl mx-auto">
+<p id="buy-error" class="hidden text-error font-medium mb-6 p-4 rounded-xl bg-error-container/30 border border-error/20" role="alert"></p>
+
+<div id="buy-main" class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container rounded-xl border border-outline-variant/10">
+<img id="buy-image" class="w-full h-full object-cover" alt="" src=""/>
+</div>
+<div class="glass-panel p-8 rounded-xl border border-outline-variant/10">
+<p class="text-xs font-bold uppercase tracking-widest text-secondary mb-2">Checkout</p>
+<h1 id="buy-title" class="serif-title text-3xl md:text-4xl font-bold text-primary mb-4 italic">Loading…</h1>
+<p id="buy-meta" class="text-secondary font-body mb-6"></p>
+<div class="border-t border-outline-variant/20 pt-6 mb-6">
+<p class="text-sm text-on-surface-variant mb-1">Seller</p>
+<p id="buy-seller" class="font-semibold text-primary"></p>
+</div>
+<div class="flex justify-between items-baseline mb-8">
+<span class="text-sm font-medium text-secondary">Total (demo)</span>
+<span id="buy-price" class="serif-title text-3xl font-bold text-primary"></span>
+</div>
+<p class="text-sm text-on-surface-variant mb-6">This is a demo checkout. No payment is processed.</p>
+<button type="button" id="buy-confirm" class="w-full py-4 bg-primary text-on-primary font-bold text-sm uppercase tracking-widest rounded-full hover:bg-primary-container transition-colors">
+Confirm purchase
+</button>
+<a href="marketplace.html" class="mt-4 block text-center text-sm font-semibold text-secondary hover:text-primary transition-colors">Back to marketplace</a>
+</div>
+</div>
+
+<div id="buy-success" class="hidden text-center py-16 max-w-lg mx-auto">
+<span class="material-symbols-outlined text-5xl text-primary mb-4" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<h2 class="serif-title text-3xl font-bold text-primary mb-4 italic">Thank you</h2>
+<p class="text-secondary font-body mb-8">Your demo order was recorded. You can continue browsing the marketplace.</p>
+<a href="marketplace.html" class="inline-flex items-center gap-2 px-8 py-3 bg-primary text-on-primary rounded-full font-bold text-sm tracking-wide hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-sm">storefront</span>
+Back to marketplace
+</a>
+</div>
+</main>
+
+<footer class="bg-[#f8f9fa] dark:bg-slate-950 w-full py-12 border-t border-slate-200/50 dark:border-slate-800/50 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-12 max-w-7xl mx-auto items-center">
+<div class="flex flex-col gap-4">
+<p class="font-['Newsreader'] text-lg italic text-[#182442] dark:text-indigo-300">Art Veda</p>
+<p class="font-['Inter'] text-sm tracking-wide text-slate-400 dark:text-slate-600">© 2024 Art Veda. The Digital Curator.</p>
+</div>
+</div>
+</footer>
+
+<nav class="md:hidden fixed bottom-0 w-full glass-panel border-t border-outline-variant/10 py-3 flex justify-around items-center z-50">
+<a class="flex flex-col items-center text-slate-400" href="feed.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] mt-1">Feed</span>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="Gallery.html">
+<span class="material-symbols-outlined">palette</span>
+<span class="text-[10px] mt-1">Gallery</span>
+</a>
+<a class="flex flex-col items-center text-primary" href="marketplace.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span class="text-[10px] mt-1 font-bold">Shop</span>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="learninghub.html">
+<span class="material-symbols-outlined">school</span>
+<span class="text-[10px] mt-1">Learn</span>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] mt-1">Profile</span>
+</a>
+</nav>
+
+<script src="auth.js"></script>
+<script src="app-routes.js"></script>
+<script>AppRoutes.redirectToAuthIfNotLoggedIn();</script>
+<script src="marketplace-buy.js"></script>
+</body>
+</html>
